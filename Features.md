@@ -1,1 +1,5 @@
-Fill
+- Products CRUD
+- Reviews CRUD
+- Search CR
+- Shopping Cart CRUD
+- Favorites page CRUD
