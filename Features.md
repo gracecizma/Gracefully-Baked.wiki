@@ -1,5 +1,5 @@
 - Products CRUD
 - Reviews CRUD
-- Search CR
 - Shopping Cart CRUD
-- Favorites page CRUD
+- Search CR
+- Favorites page CRUD (bonus)
