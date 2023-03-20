@@ -16,3 +16,10 @@ Once an item is added to my cart, I expect to see it there, as well as the subto
 If I change my mind, I should be able to delete or update the quantity of items in my cart. If there are no items in my cart, I should see a page with a link to the product listing page, with a header that there are no items currently in my cart.
 
 After I place an order, I should see it in my order history on my profile page.
+
+## Reviews
+On the main product listing page, I should see the average rating for each product based on all reviews. On a single product page, I should see all reviews along with their ratings, sorted from newest to oldest. If I have purchased this product in the past, I should see a button to leave a review.
+
+The new review should have a star rating between 1 and 5, and a text area for a comment. I should not be able to leave a review without selecting a rating and adding some text.
+
+If I have left a review before, I should be able to update my review or delete it. I should be able to do this from the product page, or from my user profile which should have a list of all my reviews.
