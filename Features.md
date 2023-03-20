@@ -2,4 +2,4 @@
 - Reviews CRUD
 - Shopping Cart CRUD
 - Search CR
-- Favorites page CRUD (bonus)
+- Favorites page RD (bonus)
