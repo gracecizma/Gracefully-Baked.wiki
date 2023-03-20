@@ -23,3 +23,8 @@ On the main product listing page, I should see the average rating for each produ
 The new review should have a star rating between 1 and 5, and a text area for a comment. I should not be able to leave a review without selecting a rating and adding some text.
 
 If I have left a review before, I should be able to update my review or delete it. I should be able to do this from the product page, or from my user profile which should have a list of all my reviews.
+
+## Search
+each page on the website should have a navigation bar at the top, which should include a search field. When I search for a specific product, that single product should appear alone. If I make a general search, I should see related items. If I make a search that matches no criteria of any products,. I should see a page suggesting I try a new search.
+
+Once I reach the search results page, I should be able to filter my results by relevancy, price, newest, or oldest.
