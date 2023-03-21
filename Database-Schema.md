@@ -48,7 +48,14 @@ Table orders {
   total_price dec
   date date
 }
+
+Table favorites {
+  id int[pk]
+  user_id int [ref: > users.id]
+  product_id int [ref: > products.id]
+}
+
 ```
 
+![image](https://user-images.githubusercontent.com/101071625/226682286-5bdcd2c5-ebbf-4811-b704-5d6dd91cf0c3.png)
 
-![image](https://user-images.githubusercontent.com/101071625/226673380-64676787-5c65-4c08-b344-594f2180df11.png)
