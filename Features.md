@@ -1,36 +1,36 @@
-## Products CRUD
+## Products
 
 ### Create
 ### Read
 ### Update 
 ### Delete
 
-## Reviews CRUD
+## Reviews
 
 ### Create
 ### Read
 ### Update 
 ### Delete
 
-## Shopping Cart CRUD
+## Shopping Cart
 
 ### Create
 ### Read
 ### Update 
 ### Delete
 
-## Search CR
+## Search
 
 ### Create
 ### Read
 
-## Favorites page CRD (bonus)
+## Favorites page (bonus)
 
 ### Create
 ### Read
 ### Delete
 
-## Order history CR (bonus)
+## Order history (bonus)
 
 ### Create
 ### Read
