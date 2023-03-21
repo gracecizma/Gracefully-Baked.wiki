@@ -1,38 +1,25 @@
 ## Products
 
-### Create
-### Read
-### Update 
-### Delete
+### Create, Read, Update, Delete
 
 ## Reviews
 
-### Create
-### Read
-### Update 
-### Delete
+### Create, Read, Update, Delete
 
 ## Shopping Cart
 
-### Create
-### Read
-### Update 
-### Delete
+### Create, Read, Update, Delete
 
 ## Search
 
-### Create
-### Read
+### Create, Read
 
 ## Favorites page (bonus)
 
-### Create
-### Read
-### Delete
+### Create, Read, Delete
 
 ## Order history (bonus)
 
-### Create
-### Read
+### Create, Read
 
 
