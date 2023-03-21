@@ -43,19 +43,24 @@ Table cart_items {
 Table orders {
   id int[pk]
   user_id int [ref: > users.id]
-  product_id int [ref: > products.id]
-  quantity int
   total_price dec
   date date
+}
+
+Table order_products {
+  id int[pk]
+  order_id int [ref: > orders.id]
+  product_id int [ref: > products.id]
+  quantity int
 }
 
 Table favorites {
   id int[pk]
   user_id int [ref: > users.id]
   product_id int [ref: > products.id]
+  is_favorite bool
 }
-
 ```
 
-![image](https://user-images.githubusercontent.com/101071625/226682286-5bdcd2c5-ebbf-4811-b704-5d6dd91cf0c3.png)
+![image](https://user-images.githubusercontent.com/101071625/226694857-7f1dd6fb-b16e-4441-b15b-8d3d6c31b8f9.png)
 
