@@ -35,8 +35,14 @@
 
 ### Create, Read, Delete
 
+* From ```/:userId/profile``` I should see a list of all products I have added to my "favorites" list. I should see an option to remove these items from my favorites list, but it will not remove them from the site.
+* From ```/products/:productId``` I should see an option to add this product to my list of favorites. After selecting this option, the list on my profile should automatically update, with the newest added shown first.
+
 ## Order history (bonus)
 
 ### Create, Read
+
+* From ```/:userId/profile``` I should see a list of all orders I have placed in the past, shown in order from newest to oldest. each order should show what products were purchased.
+* After placing an order through the shopping cart, this order history should automatically update with my newest order. 
 
 
