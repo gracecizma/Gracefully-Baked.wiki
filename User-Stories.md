@@ -31,3 +31,6 @@ Once I reach the search results page, I should be able to filter my results by r
 
 ## Favorites Page
 On my user profile, I should see a list of products I have favorited, either because I enjoyed them or want to remember to order them in the future. Each listing should link me to the product's detail page, and each listing should have an option to remove it from my favorites page.
+
+## Order History
+On my user profile, I should see a list of orders I have placed previously, and what products were in those orders. This should populate with a new order after I have successfully checked out with a shopping cart, and should be listed in order from most recent to oldest.
