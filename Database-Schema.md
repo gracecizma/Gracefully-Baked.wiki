@@ -17,11 +17,9 @@ Table products {
   seller_id int [ref: > users.id]
 }
 
-Table product_images {
-  id int[PK]
-  url string
-  preview bool
-  product_id int [ref: > products.id]
+Table categories {
+  id int[pk]
+  name string
 }
 
 Table reviews {
@@ -62,5 +60,5 @@ Table favorites {
 }
 ```
 
-![image](https://user-images.githubusercontent.com/101071625/226694857-7f1dd6fb-b16e-4441-b15b-8d3d6c31b8f9.png)
+![image](https://user-images.githubusercontent.com/101071625/228687226-e5652696-a0bd-45c6-a590-3856e872f571.png)
 
